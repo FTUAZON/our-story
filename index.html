@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>OUR STORY</title>
+<meta name="description" content="Now streaming: us.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#000000">
+<meta name="color-scheme" content="dark">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Our Story">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="OUR STORY">
+<meta property="og:description" content="Now streaming: us.">
+<link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+<link rel="preload" href="assets/fonts/bebas-neue.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="booting">
+
+<!-- intro -->
+<div id="intro"><canvas id="introC" aria-hidden="true"></canvas><button id="introSkip" class="ghost">Skip intro</button></div>
+<div id="loader" hidden><i class="ring"></i></div>
+
+<!-- profiles -->
+<section id="profiles" hidden aria-labelledby="who">
+  <div><h1 id="who">Who’s watching?</h1><div id="profileList"></div><p class="hint">Sound on for this one.</p></div>
+</section>
+
+<!-- app -->
+<div id="app" hidden>
+  <header id="nav">
+    <a class="logo" href="#/home" aria-label="Our Story, home">OUR STORY</a>
+    <nav aria-label="Main"><a href="#/home">Home</a><a href="#/series">Series</a><a href="#/movies">Movies</a><a href="#/list">My List</a></nav>
+    <span class="sp"></span>
+    <a class="icn" href="#/search" aria-label="Search" data-ic="search"></a>
+    <div id="menuWrap"><button id="avatar" aria-label="Profile menu" aria-expanded="false" aria-controls="menu"></button><div id="menu" hidden></div></div>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <nav id="tabs" aria-label="Main, mobile"><a href="#/home" data-ic="home">Home</a><a href="#/series" data-ic="series">Series</a><a href="#/movies" data-ic="film">Movies</a><a href="#/list" data-ic="check">My List</a></nav>
+</div>
+
+<!-- hover preview -->
+<div id="hover" hidden></div>
+
+<!-- details -->
+<div id="detail" class="ov" hidden role="dialog" aria-modal="true"><div class="sheet"></div></div>
+
+<!-- photo viewer -->
+<div id="viewer" class="ov" hidden role="dialog" aria-modal="true" aria-label="Photo viewer"></div>
+
+<!-- video player -->
+<div id="player" class="ov" hidden role="dialog" aria-modal="true" aria-label="Video player">
+  <div id="stage"><video id="vid" playsinline preload="auto"></video><div id="reel"><i class="bgr"></i><i class="bgr"></i><img alt=""><img alt=""><p id="cap"></p></div></div>
+  <div id="pload"><i class="ring"></i></div>
+  <div id="shade"></div>
+  <div id="ptop"><button class="pb" id="pback" aria-label="Back" data-ic="back"></button><span id="pmini"></span></div>
+  <div id="pmid"><button class="pb" data-a="rew" aria-label="Back 10 seconds" data-ic="rew"></button><button class="pb big" data-a="play" aria-label="Play or pause"></button><button class="pb" data-a="fwd" aria-label="Forward 10 seconds" data-ic="fwd"></button></div>
+  <div id="pbot">
+    <div class="tl"><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Timeline"><span id="left">0:00</span></div>
+    <div class="ctl">
+      <button class="pb" data-a="play" aria-label="Play or pause"></button>
+      <button class="pb d" data-a="rew" aria-label="Back 10 seconds" data-ic="rew"></button>
+      <button class="pb d" data-a="fwd" aria-label="Forward 10 seconds" data-ic="fwd"></button>
+      <button class="pb" data-a="replay" aria-label="Replay from the start" data-ic="replay"></button>
+      <span class="volw"><button class="pb" data-a="mute" aria-label="Mute"></button><input type="range" id="vol" min="0" max="100" aria-label="Volume"></span>
+      <span id="ptitle"></span>
+      <button class="pb lab" data-a="next" aria-label="Next episode" data-ic="next"><b>Next</b></button>
+      <button class="pb" data-a="full" aria-label="Full screen" data-ic="full"></button>
+    </div>
+  </div>
+  <div id="pend" hidden></div>
+</div>
+
+<!-- New Year special and credits -->
+<div id="special" class="ov" hidden role="dialog" aria-modal="true" aria-label="New Year special">
+  <div id="sphoto"></div><canvas id="spC" aria-hidden="true"></canvas><canvas id="spF" aria-hidden="true"></canvas><div id="sptext" aria-live="polite"></div>
+  <div id="spctl"><button class="ghost" id="spskip">Skip ahead</button><button class="pb" id="spclose" aria-label="Close" data-ic="x"></button></div>
+</div>
+
+<!-- music -->
+<audio id="song" loop preload="metadata"></audio>
+<section id="music" hidden aria-label="Music player"></section>
+<div id="toast" role="status"></div>
+<noscript><p style="padding:20vh 8vw;color:#fff;font:20px sans-serif">Please turn on JavaScript to watch Our Story.</p></noscript>
+
+<script src="assets/config.js"></script>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
