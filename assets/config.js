@@ -62,7 +62,7 @@ window.OUR_STORY = {
     { title: 'The Little Things', episodes: [
       { title: 'Cringe Comedy Special', image: 's4e1-cringe-comedy.jpg',   desc: 'My worst jokes. Your real laugh.', video: '' },
       { title: 'Dinner for Two',     image: 's4e3-dinner-for-two.jpg',     desc: 'Nothing fancy. Exactly right.', video: '' },
-      { title: 'Road Trip',      image: 's4e4-doing-nothing.png',      desc: 'A full day of it. Would do it again.', video: '', focus: '35% 60%' } ] },
+      { title: 'Road Trip',      image: 's4e4-doing-nothing.jpg',      desc: 'A full day of it. Would do it again.', video: '', focus: '35% 60%' } ] },
     { title: 'Still Choosing You', episodes: [
       { title: 'Our First Tease',     image: 's1e1-same-office.jpg',     desc: 'Where they First Tease us.', video: '', focus: '58% 60%' },
       { title: 'Our First', image: 'IMG_0597.jpg', desc: 'Our First date at Rhamzas, The Cake, You, and Me :)', video: 'placeholder-clip.mp4', focus: '38% 60%' }] },
@@ -78,7 +78,7 @@ window.OUR_STORY = {
     { id: 'office',    title: 'Office Hours',             image: 's1e1-same-office.jpg', tags: ['Romance', 'Workplace'], desc: 'Everyone in the room knew. Except the two of us.', photos: ['S1E1', 'S1E2', 'S1E3', 'S1E4'], video: '' },
     { id: 'cringe',    title: 'Cringe: The Movie',        image: 's4e1-cringe-comedy.jpg', tags: ['Comedy', 'Unfortunately Real'], desc: 'One man. Terrible jokes. One woman who laughs anyway.', photos: ['S4E1', 'S1E2', 'S3E3'], video: '' },
     { id: 'away',      title: 'Somewhere With You',       image: 's3e1-by-the-sea.jpg', tags: ['Adventure', 'Travel'], desc: 'The place never mattered that much.', photos: ['S3E1', 'S3E2', 'S3E3', 'S3E4'], video: '' },
-    { id: 'nothing',   title: 'Road trip',   image: 's4e4-doing-nothing.png', focus: '35% 60%', tags: ['Slice of Life', 'Cozy'], desc: 'No plot. Five stars.', photos: ['S4E4', 'S4E3', 'S5E1'], video: '' }
+    { id: 'nothing',   title: 'Road trip',   image: 's4e4-doing-nothing.jpg', focus: '35% 60%', tags: ['Slice of Life', 'Cozy'], desc: 'No plot. Five stars.', photos: ['S4E4', 'S4E3', 'S5E1'], video: '' }
   ],
 
   /* ---------- home page rows: 'S1E1' for an episode, or a movie id ---------- */
