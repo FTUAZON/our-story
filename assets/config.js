@@ -36,7 +36,7 @@ window.OUR_STORY = {
     desc: 'Two souls, finding their way through the same beautiful story. Countless moments, each becoming a memory worth keeping. And as the pages turn, our forever continues to unfold. ❤️',
     video: '',                           // e.g. 'us-montage.mp4'
     /* used for the film when there is no video: 'S1E1' means that episode's photo, or give a file name */
-    photos: ['IMG_3234.jpg', 'S1E1', 'S1E2', 'S2E1', 'S2E4', 'S3E1', 'S3E2', 'S4E1', 's4e4-doing-nothing.png', 's2e2-the-long-way-home.jpg', 's3e1-by-the-sea2.jpg', 's2e3-movie-night.png'],
+    photos: ['IMG_3234.jpg', 'S1E1', 'S1E2', 'S2E1', 'S2E4', 'S3E1', 'S3E2', 'S4E1', 's4e4-doing-nothing.jpg', 's2e2-the-long-way-home.jpg', 's3e1-by-the-sea2.jpg', 's2e3-movie-night.png'],
     captions: ['', 'It started at the office.', 'Our First Concert.', 'Our First Date.', 'Our Movie Night.', 'By the sea.', 'Everywhere, really.', 'You laughed at my worst jokes.']
   },
 
